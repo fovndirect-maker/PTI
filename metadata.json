@@ -1,0 +1,6 @@
+{
+  "name": "PTI Care - Tháp Bảo An & Giải Pháp Bảo Hiểm",
+  "description": "Nền tảng bảo hiểm PTI Care tích hợp tháp bảo an 3D, tra cứu cơ sở y tế, gara liên kết, tính phí bảo hiểm và luồng đăng ký tư vấn tối ưu trên di động.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
